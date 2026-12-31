@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page Title -->
+  <title>Short Stories | A.C. Chen</title>
+  <!-- Google Fonts: Orbitron (Site Title) & EB Garamond (Regular Text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="default.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- ================= STICKY COLLAPSIBLE NAVIGATION ================= -->
+    <header>
+      <div class="header-bar">
+        <!-- TITLE -->
+        <a href="homepage.html" class="site-title">A.C. Chen</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" onclick="const nav=document.getElementById('site-nav'); const open=nav.classList.toggle('open'); this.setAttribute('aria-expanded', open);">
+          <span>Menu</span> <span aria-hidden="true">&#9776;</span>
+        </button>
+      </div>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+
+          <!-- MENU -->
+          <li class="nav-group">
+            <span class="nav-heading">Books</span>
+            <ul class="nav-sublist">
+              <li><a href="book-1.html">To Hold a Flame</a></li>
+              <li><a href="book-2.html">Asclepius Book 2</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-group">
+            <span class="nav-heading">Other Works</span>
+            <ul class="nav-sublist">
+              <li><a href="stories.html" class="active">Short Stories</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-group">
+            <span class="nav-heading">More</span>
+            <ul class="nav-sublist">
+              <li><a href="about.html">About Me</a></li>
+            </ul>
+          </li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ================= SHORT STORIES CONTENT ================= -->
+    <main>
+      <h1>Short Stories</h1>
+
+      <hr class="section-divider">
+
+      <!-- From the World of Asclepius -->
+      <section>
+        <h2><u>From the world of The Asclepius Series</u></h2>
+        <ul class="item-list">
+          
+          <!-- Story 1 -->
+          <li>
+            <h3>The City of the Tiger</h3>
+            <p>Set more than fifty years before the events of <em>To Hold a Flame</em>, this stories answers some important questions. How did Ilion and the North first meet? How did the city of Tigrisopolis get its name? This story reveals all that a much more, including a tragedy that very much shaped the personality of a young Tigris.
+</p>
+            <a href="cot.html" class="btn">Read now</a>
+          </li>
+
+        </ul>
+      </section>
+
+      <hr class="section-divider">
+
+      <!-- ✏️ EDIT HERE: Standalone Works -->
+      <section>
+        <h2><u>Standalone Works</u></h2>
+        <ul class="item-list">
+          
+          <!-- Standalone Story 1 -->
+          <li>
+            <h3>Come Back For Me</h3>
+            <p>Dr. Horatio Janus has spent two decades escaping the guilt of his brother Dorian's tragic death in a fire. But when the events of what could've been begin blending with reality, it becomes harder and harder for Horatio to hide. As the boundaries between the past and present collapse, Horatio must confront the ultimate sacrifice to appease a ghost determined to rewrite the past—and the future.</p>
+            <a href="comeback.html" class="btn">Read now</a>
+          </li>
+
+ 
+
+        </ul>
+      </section>
+
+  <h2>More short stories coming soon!</h2>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+      <span>&copy; 2026 A.C. Chen</span>
+      <div>
+        <a href="mailto:archon.aiden@gmail.com">Email</a> &middot;
+        <a href="#">YouTube</a> &middot;
+        <a href="#">SnipFic</a> &middot;
+        <a href="#">Amazon</a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

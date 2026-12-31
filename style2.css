@@ -1,0 +1,309 @@
+/* =========================================================
+   ✏️ EDIT HERE: GOOGLE FONTS, COLORS & TYPOGRAPHY
+   Change these variables once to update the whole website.
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Orbitron:wght@400;500;700&display=swap');
+
+:root {
+  --bg-gradient: linear-gradient(135deg, #02011a, #131140, #302f4f);      
+  --bg-color: #521E15;
+  --text-color: #eddac2;    
+  --muted-color: #b39d82;    /* Subtitles and dates */
+  --accent-color: #eddac2;   /* Primary link color */
+  --hover-color: #fc8151;    /* Color when hovering over links */
+  --border-color: #b4b2d9;   /* Thin divider lines */
+
+  --font-title: 'Orbitron', sans-serif;
+  --font-body: 'EB Garamond', Georgia, serif;
+  --max-width: 1280px;        /* Keeps reading width comfortable */
+}
+
+/* --- BASE RESET & TYPOGRAPHY --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-gradient);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  line-height: 1.75;
+  font-size: 19px;
+  padding: 0 24px;
+  overflow-x: clip;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* --- LINKS (No underlines; color change on hover) --- */
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  border-bottom: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--hover-color);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-body);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.65rem; margin-bottom: 1rem; }
+h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+
+p { margin-bottom: 1.4rem; }
+
+.muted {
+  color: var(--muted-color);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* --- STICKY COLLAPSIBLE HEADER & MENU --- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-color);
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  padding: 28px 24px 24px;
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 48px;
+}
+
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.site-title {
+  font-family: var(--font-title);
+  font-size: 1.35rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-color);
+  display: inline-block;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-title:hover {
+  color: var(--hover-color);
+}
+
+.menu-toggle {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 6px 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-toggle:hover {
+  color: var(--hover-color);
+  border-color: var(--hover-color);
+}
+
+.site-nav {
+  display: none;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-color);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.site-nav.open {
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-group {
+  margin: 6px 0;
+  padding-left: 14px;
+  border-left: 1px solid var(--border-color);
+}
+
+.nav-heading {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-color);
+  margin-bottom: 6px;
+}
+
+.nav-sublist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.site-nav a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--hover-color);
+}
+
+.site-nav a.active {
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.site-nav a.active:hover {
+  color: var(--hover-color);
+}
+
+/* --- BUTTONS --- */
+.btn {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 9px 20px;
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+  text-decoration: none;
+  margin-right: 12px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--hover-color);
+  border-color: var(--hover-color);
+  color: var(--bg-color);
+}
+
+/* --- LAYOUT HELPERS --- */
+.split-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+.book-cover, .portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border-color);
+  background-color: #eae7e1;
+}
+
+.section-divider {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  margin: 48px 0;
+}
+
+/* --- LIST ITEMS (Books, Stories) --- */
+.item-list {
+  list-style: none;
+}
+
+.item-list li {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.item-list li:first-child {
+  padding-top: 0;
+}
+
+/* --- ART GALLERY GRID --- */
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 32px;
+}
+
+.art-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--border-color);
+  margin-bottom: 10px;
+}
+
+.art-caption {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--muted-color);
+}
+
+/* --- FOOTER --- */
+footer {
+  margin-top: 80px;
+  padding: 32px 0 48px;
+  border-top: 1px solid var(--border-color);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--muted-color);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 650px) {
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+  .book-cover, .portrait {
+    max-width: 240px;
+  }
+}
