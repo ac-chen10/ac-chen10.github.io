@@ -275,3 +275,14 @@ footer {
   flex-wrap: wrap;
   gap: 16px;
 }
+
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 650px) {
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+  .book-cover, .portrait {
+    max-width: 240px;
+  }
+}
